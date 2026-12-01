@@ -1,0 +1,58 @@
+[
+  {
+    "name": "learning-amortization.md",
+    "encoding": "utf-8",
+    "sha": "408ec744c9277edcf8eba45c3cf400aac86eef1b",
+    "display_url": "https://github.com/jacksonjp0311-gif/learning-amortization/blob/main/README.md",
+    "display_title": "README.md"
+  },
+  {
+    "name": "PulseFlow.md",
+    "encoding": "utf-8",
+    "sha": "56cd9ac28e40e287a25fc839687eea1391dec034",
+    "display_url": "https://github.com/jacksonjp0311-gif/PulseFlow/blob/main/README.md",
+    "display_title": "README.md"
+  },
+  {
+    "name": "SYMBIOTE.md",
+    "encoding": "utf-8",
+    "sha": "6e142d54b644615dff4483ce0a8a814dd3234306",
+    "display_url": "https://github.com/jacksonjp0311-gif/SYMBIOTE/blob/main/docs/V11_ENGINE_STATUS.md",
+    "display_title": "V11_ENGINE_STATUS.md"
+  },
+  {
+    "name": "interior-web-transformer.md",
+    "encoding": "utf-8",
+    "sha": "4b861a408c06d944132fb121b9bed0954b62a160",
+    "display_url": "https://github.com/jacksonjp0311-gif/interior-web-transformer/blob/a3875368e5f9d270585db6e369f390b1d493f2fd/evidence/diagnostic_v1_1/RESULTS.md",
+    "display_title": "RESULTS.md"
+  },
+  {
+    "name": "paper__whitepaper.md",
+    "encoding": "utf-8",
+    "sha": "8436d3c886cf5defb0098c39e564aa18a5ae7054",
+    "display_url": "https://github.com/jacksonjp0311-gif/learning-amortization/blob/98d44555e4596a40d8a9dc32d964ab6976f9af8c/paper/whitepaper.md",
+    "display_title": "whitepaper.md"
+  },
+  {
+    "name": "case_study__packetlm__SOURCES.md",
+    "encoding": "utf-8",
+    "sha": "2b6230870cc4757512afd0724fdb4881e9a4bfc5",
+    "display_url": "https://github.com/jacksonjp0311-gif/learning-amortization/blob/98d44555e4596a40d8a9dc32d964ab6976f9af8c/case_study/packetlm/SOURCES.md",
+    "display_title": "SOURCES.md"
+  },
+  {
+    "name": "evidence__diagnostic_v1_1__verify_archive.py",
+    "encoding": "utf-8",
+    "sha": "bc9aa1a050069e0fe0e5ffac1057bd8a605650c7",
+    "display_url": "https://github.com/jacksonjp0311-gif/interior-web-transformer/blob/a3875368e5f9d270585db6e369f390b1d493f2fd/evidence/diagnostic_v1_1/verify_archive.py",
+    "display_title": "verify_archive.py"
+  },
+  {
+    "name": "evidence__diagnostic_v1_1__PROTOCOL.md",
+    "encoding": "utf-8",
+    "sha": "b2dc9643ffd3209a612477b59bcdee463305d2c0",
+    "display_url": "https://github.com/jacksonjp0311-gif/interior-web-transformer/blob/a3875368e5f9d270585db6e369f390b1d493f2fd/evidence/diagnostic_v1_1/PROTOCOL.md",
+    "display_title": "PROTOCOL.md"
+  }
+]

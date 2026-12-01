@@ -1,0 +1,54 @@
+{
+  "scope": "SYNTHETIC teaching examples; not empirical case-study replication",
+  "capability": {
+    "Cp": 7.5,
+    "Cpk": -1.6666666666666667,
+    "mean_chart_limits_ms": [
+      98.8,
+      101.2
+    ],
+    "normal_p_out": 0.9999997133484281
+  },
+  "defects": {
+    "units": 1000,
+    "opportunities_per_unit": 3,
+    "failed_checks": 12,
+    "defective_units": 10,
+    "DPMO": 4000,
+    "defective_unit_rate": 0.01
+  },
+  "zero_failures": {
+    "n": 300,
+    "one_sided_confidence": 0.95,
+    "upper_bound": 0.00993608194445772
+  },
+  "paired_binary": {
+    "n": 200,
+    "candidate_only": 20,
+    "baseline_only": 10,
+    "both_correct": 150,
+    "neither": 20,
+    "effect": 0.05,
+    "t_approx_ci95": [
+      -0.003686712669374634,
+      0.10368671266937464
+    ]
+  },
+  "cost": {
+    "candidate": 120,
+    "reference": 100,
+    "A": -0.19999999999999996,
+    "ratio": 1.2
+  },
+  "identities": {
+    "squared_loss": "PASS",
+    "autocorrelated_mean_variance": "PASS",
+    "EWMA_variance": "PASS"
+  },
+  "dependencies": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  }
+}

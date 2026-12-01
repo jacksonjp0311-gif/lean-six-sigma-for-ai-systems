@@ -1,0 +1,4 @@
+# Preserve the byte identity of archived research artifacts on every checkout.
+research/** -text
+releases/** -text
+licenses/** -text

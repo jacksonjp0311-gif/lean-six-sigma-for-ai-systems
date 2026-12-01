@@ -1,0 +1,40 @@
+{
+  "version": "0.1.0",
+  "author": "James Paul Jackson",
+  "preparation_date": "2026-11-30 America/New_York",
+  "scope": "Internal computational checks and documentary source audit",
+  "synthetic_reproduction": "PASS",
+  "numeric_checks": [
+    "capability indices",
+    "mean-chart limits",
+    "DPMO denominators",
+    "zero-failure bound inversion",
+    "paired t approximate interval",
+    "cost ratio",
+    "squared-loss identity",
+    "correlated mean variance",
+    "EWMA variance"
+  ],
+  "source_snapshots_git_blob_identity": "PASS for all eight included snapshots",
+  "pdf": {
+    "pages": 16,
+    "author_metadata": "James Paul Jackson",
+    "text_bounds": "PASS",
+    "rendered_page_review": "All pages reviewed through final contact sheets; representative pages inspected at readable resolution",
+    "external_peer_review": false
+  },
+  "case_study_reruns": false,
+  "external_independent_review": false,
+  "dependencies": {
+    "python": "3.12.10",
+    "reportlab": "4.5.1",
+    "Pillow": "13.0.0",
+    "PyMuPDF": "2.1"
+  },
+  "limitations": [
+    "Gist source read and pinned but not fully mirrored offline",
+    "Case-study result and independent-verification claims remain source-reported",
+    "PDF equation images retain editable LaTeX only in Markdown",
+    "No bit-for-bit PDF rebuild guarantee"
+  ]
+}

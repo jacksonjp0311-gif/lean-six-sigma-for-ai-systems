@@ -1,0 +1,14 @@
+claim_id,location,claim_type,evidence,status,limitation
+C01,Sections 1 and 6,established conceptual distinction,NIST capability and synthetic example,Supported conditional on stated model,Stable behavior is not proof of conformance
+C02,Section 4,measurement model,NIST gauge studies and crossed-effects assumptions,Qualified,No empirical judge study performed
+C03,Section 5,statistical formulas,NIST chart guidance and covariance derivation,Internally audited,Dependence and baseline estimation require application calibration
+C04,Section 6,capability and DPMO,NIST capability and explicit exposure definitions,Internally audited,No AI sigma certification or joint reliability estimate
+C05,Sections 7 and 8,synthetic paired comparison,results/synthetic_results.json,Recomputed,Paired t interval is an explicitly labeled approximation for binary differences
+C06,Section 9.1,repository-reported cost result,learning-amortization pinned paper and source register,Documentary only,Raw cost-log reproduction not rerun here
+C07,Section 9.2,exploratory feedback and observation,PulseFlow pinned README,Documentary only,No causal controller benefit established
+C08,Section 9.3,scoped release success,SYMBIOTE pinned engine-status record,Source-reported,No independent artifact qualification here
+C09,Section 9.4,diagnostic criterion failure,interior fixed RESULTS and PROTOCOL,Source-reported,No raw archive verifier execution here
+C10,Section 9.4,independent recount claim,interior RESULTS and inspected verifier,Attributed to source,Not a fresh independent replication by this paper
+C11,Section 10,release gate synthesis,Canonical foundation plus established methods,Proposed,No universal safety or utility guarantee
+C12,Section 11,framework effectiveness,Prospective protocol,Untested,Author-associated purposive case selection cannot validate effectiveness
+C13,Section 8,synthetic arithmetic and identities,scripts/reproduce.py,Executed,Not measurements of real AI systems
